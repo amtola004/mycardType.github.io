@@ -1,0 +1,1 @@
+# mycardType.github.io
